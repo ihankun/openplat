@@ -1,6 +1,6 @@
 {
   "name": "openplat",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "组件库",
   "main": "dist/bundle.es.min.js",
   "scripts": {
@@ -26,7 +26,7 @@
   "author": "hankun <ihankun@outlook.com>",
   "private": false,
   "license": "ISC",
-  "registory": "http://registry.npmjs.org",
+  "registry": "http://registry.npmjs.org",
   "dependencies": {},
   "devDependencies": {
     "@babel/core": "^7.20.5",

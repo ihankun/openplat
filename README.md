@@ -1,7 +1,7 @@
-# vue组件库
-- 用于vue项目框架使用
+# 组件库
+- 项目框架使用
 
 ## 使用方法
-npm install k-framework-vue
+npm install openplat
 
 ## 组件介绍
